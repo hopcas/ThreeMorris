@@ -1,0 +1,13 @@
+# gui_app.py 依赖
+customtkinter>=5.2.2
+PyYAML>=6.0.1
+python-docx>=0.8.11
+chardet>=5.0.0
+pygtrie>=2.5.0
+Levenshtein>=0.25.1
+pypinyin>=0.49.0
+Jinja2>=3.1.2
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# board_app.py 仅用标准库 tkinter，无需额外安装
